@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>학습지 모음 · 클래스 키트</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:'Malgun Gothic','Apple SD Gothic Neo',sans-serif;color:#172238;background:#edf3fc}
+header{text-align:center;padding:44px 16px 8px}
+h1{font-size:30px;margin:0;color:#31369b;letter-spacing:-.5px}
+header p{margin:10px 0 0;color:#54627b;font-size:15px}
+main{max-width:900px;margin:26px auto 0;padding:0 16px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid #dbe3ee;border-radius:16px;padding:24px 22px 22px;box-shadow:0 4px 14px #283b5610}
+.card-badge{align-self:flex-start;font-size:12px;font-weight:800;color:#31369b;background:#eef1ff;border-radius:999px;padding:4px 10px;margin-bottom:12px}
+.card h2{margin:0 0 8px;font-size:20px;color:#172238;line-height:1.35}
+.card p{margin:0 0 18px;font-size:14px;color:#54627b;line-height:1.6;flex:1}
+.card a.card-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:12px 17px;border-radius:9px;background:#397cf2;color:#fff;font-size:15px;font-weight:700;text-decoration:none}
+.card a.card-link:hover{background:#2f6bd8}
+.support-footer{max-width:900px;margin:34px auto 44px;padding:0 16px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.support-footer-text{margin:0;font-size:13px;font-weight:600;color:#54627b}
+.support-footer-link{display:inline-flex;align-items:center;gap:6px;padding:10px 22px;border-radius:999px;background:#fff8ec;border:1.5px solid #f0c48a;color:#8a5a1f;font-size:14px;font-weight:800;text-decoration:none}
+.support-footer-link:hover{background:#fff1da;border-color:#d99a4a}
+.other-apps{width:100%;max-width:620px;margin-top:8px;padding:18px 20px;background:#fff;border:1px solid #dbe3ee;border-radius:12px;box-shadow:0 4px 12px #283b5610;text-align:left}
+.other-apps-title{margin:0 0 12px;font-size:14px;font-weight:800;color:#31369b;text-align:center}
+.other-apps-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:13px;color:#334155;line-height:1.55}
+.other-apps-list strong{color:#172238}
+.other-apps-list a{color:#31369b;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.other-apps-group{margin:0}
+.other-apps-group-label{margin:0 0 6px;font-size:13px;color:#334155;line-height:1.55}
+.other-apps-sublist{list-style:none;margin:0;padding:0 0 0 2px;display:flex;flex-direction:column;gap:4px;font-size:13px;color:#334155;line-height:1.55}
+.other-apps-sublist li{position:relative;padding-left:12px}
+.other-apps-sublist li::before{content:"\00B7";position:absolute;left:2px;color:#66758b;font-weight:800}
+@media(max-width:640px){
+  header{padding:30px 14px 6px}
+  h1{font-size:25px}
+  main{grid-template-columns:1fr;gap:14px;margin-top:20px}
+  .card{padding:20px 18px 18px}
+  .support-footer{padding:0 12px;margin-bottom:32px}
+  .other-apps{padding:16px}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>학습지 모음</h1>
+  <p>브라우저에서 바로 만들고 인쇄하는 무료 학습지</p>
+</header>
+<main>
+  <article class="card">
+    <span class="card-badge">문장쓰기</span>
+    <h2>학년별 자동 문장쓰기 학습지 (세로형·다부수 생성)</h2>
+    <p>1~6학년 문장을 부수별로 겹치지 않게 대량 생성해 A4 세로 15칸 쓰기 노트로 인쇄합니다. 문장 수정, 저장·불러오기, 다부수 인쇄를 지원합니다.</p>
+    <a class="card-link" href="./writing/">문장쓰기 학습지 만들기</a>
+  </article>
+  <article class="card">
+    <span class="card-badge">수학 연산</span>
+    <h2>초등학교 학년별 수학 연산 문제지 (반복 학습)</h2>
+    <p>1~6학년 연산 문제를 유형과 문항 수를 골라 만들고, 채점과 오답 다시 풀기, 정답지 인쇄까지 한 화면에서 할 수 있습니다.</p>
+    <a class="card-link" href="https://class-kit-lab.github.io/math-worksheet/" target="_blank" rel="noopener noreferrer">문제지 바로 쓰기</a>
+  </article>
+</main>
+<footer class="support-footer">
+  <p class="support-footer-text">이 학습지가 도움이 되셨다면, 작은 응원으로 더 좋은 학습 자료를 만들어 갑니다.</p>
+  <a class="support-footer-link" href="https://litt.ly/cho8232" target="_blank" rel="noopener noreferrer">🙌 1,000원 응원하기</a>
+  <section class="other-apps" aria-labelledby="otherAppsTitle">
+    <h2 class="other-apps-title" id="otherAppsTitle">만든 다른 앱도 써 보세요</h2>
+    <ul class="other-apps-list">
+      <li>
+        <strong>벨소리 제작기</strong> (안드로이드 · 구글 플레이) —
+        <a href="https://play.google.com/store/apps/details?id=com.jangwoo.ringtonemaker" target="_blank" rel="noopener noreferrer">구글 플레이에서 보기</a>
+      </li>
+      <li class="other-apps-group">
+        <p class="other-apps-group-label"><strong>피클 미니앱 4종</strong> — 피클 앱 안 미니앱 스토어에서 검색 · <a href="https://pickle.com/ko" target="_blank" rel="noopener noreferrer">피클 앱 받기</a></p>
+        <ul class="other-apps-sublist">
+          <li><strong>도마뱀 케어</strong> — 급식·청소 기록 달력과 하루 상식</li>
+          <li><strong>피클 초대장 스레드 도우미</strong> — 초대 링크·스레드 댓글 초안 정리</li>
+          <li><strong>코스트코 장보기</strong> — 55종 목록·수량·예상 합계</li>
+          <li><strong>트레이더스 장보기</strong> — 64종 목록·수량·예상 합계</li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+</footer>
+</body>
+</html>

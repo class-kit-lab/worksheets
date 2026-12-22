@@ -1,0 +1,302 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>학년별 자동 문장쓰기 학습지 (세로형·다부수 생성)</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:'Malgun Gothic','Apple SD Gothic Neo',sans-serif;color:#172238;background:#edf3fc}header{text-align:center;padding:24px 12px 8px}h1{font-size:28px;margin:0;color:#31369b}header p{margin:8px;color:#54627b;font-size:14px}.controls{max-width:1100px;margin:14px auto;padding:18px;background:white;border:1px solid #dbe3ee;border-radius:16px;display:flex;align-items:end;gap:12px;flex-wrap:wrap}.field{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:14px}.field select,.field input{padding:10px;border:1px solid #b9c6da;border-radius:8px;font-size:16px;min-width:110px}button{border:0;border-radius:9px;padding:12px 17px;font-size:15px;font-weight:700;cursor:pointer;background:#e7ebf4;color:#26334a}button.primary{background:#397cf2;color:white}.help{max-width:1100px;margin:8px auto 16px;font-size:13px;color:#526178;padding:0 5px}.pages{display:flex;flex-direction:column;align-items:center;gap:20px;padding:4px 12px 35px}.page{width:210mm;height:297mm;background:white;padding:13mm 12mm 12mm;box-shadow:0 3px 18px #283b5625;overflow:hidden;position:relative}.pagehead{display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid #222;padding-bottom:6mm;margin-bottom:6mm}.pagehead h2{font-size:25px;letter-spacing:1px;margin:0;color:#000}.exercise{display:grid;grid-template-columns:10mm 1fr;gap:3mm;margin-bottom:5.5mm;break-inside:avoid}.num{font-size:17px;font-weight:bold;text-align:right;padding-top:3.5mm}.lines{display:flex;flex-direction:column;gap:1.5mm}.gridline{height:16.5mm;display:grid;grid-template-columns:repeat(15,minmax(0,1fr));border:1.5px solid #222}.cell{position:relative;display:flex;align-items:center;justify-content:center;border-right:1px solid #555;min-width:0;font-size:26px;font-weight:700;color:#000}.cell:last-child{border-right:0}.cell:before{content:"";position:absolute;top:50%;left:0;right:0;border-top:1px dashed #d3d3d3;pointer-events:none}.cell:after{content:"";position:absolute;top:0;bottom:0;left:50%;border-left:1px dashed #dedede;pointer-events:none}.cell span{position:relative;z-index:1;background:transparent}.editbox{width:100%;font-size:14px;border:1px solid #d4dfec;border-radius:7px;padding:6px 8px;margin-bottom:3px}.editlabel{font-size:11px;color:#66758b;margin-bottom:2px}.continuation{padding-top:14mm}.warning{color:#ad4b16;font-weight:700}.screenonly{}@page{size:A4 portrait;margin:0}.btn-support{display:inline-flex;align-items:center;gap:6px;border:1.5px solid #f0c48a;border-radius:9px;padding:12px 17px;font-size:15px;font-weight:700;text-decoration:none;background:#fff8ec;color:#8a5a1f;white-space:nowrap}.btn-support:hover{background:#fff1da;border-color:#d99a4a}.support-footer{max-width:1100px;margin:0 auto 44px;padding:0 16px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}.support-footer-text{margin:0;font-size:13px;font-weight:600;color:#54627b}.support-footer-link{display:inline-flex;align-items:center;gap:6px;padding:10px 22px;border-radius:999px;background:#fff8ec;border:1.5px solid #f0c48a;color:#8a5a1f;font-size:14px;font-weight:800;text-decoration:none}.support-footer-link:hover{background:#fff1da;border-color:#d99a4a}.other-apps{width:100%;max-width:620px;margin-top:8px;padding:18px 20px;background:#fff;border:1px solid #dbe3ee;border-radius:12px;box-shadow:0 4px 12px #283b5610;text-align:left}.other-apps-title{margin:0 0 12px;font-size:14px;font-weight:800;color:#31369b;text-align:center}.other-apps-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:13px;color:#334155;line-height:1.55}.other-apps-list strong{color:#172238}.other-apps-list a{color:#31369b;font-weight:700;text-decoration:underline;text-underline-offset:2px}.other-apps-group{margin:0}.other-apps-group-label{margin:0 0 6px;font-size:13px;color:#334155;line-height:1.55}.other-apps-sublist{list-style:none;margin:0;padding:0 0 0 2px;display:flex;flex-direction:column;gap:4px;font-size:13px;color:#334155;line-height:1.55}.other-apps-sublist li{position:relative;padding-left:12px}.other-apps-sublist li::before{content:"\00B7";position:absolute;left:2px;color:#66758b;font-weight:800}@media print{.page{zoom:1!important;transform:none!important}body{background:white}header,.controls,.help,.screenonly,.no-print,.support-footer{display:none!important}.pages{padding:0;gap:0;display:block}.page{width:210mm;height:297mm;box-shadow:none;margin:0;break-after:page;page-break-after:always}.page:last-child{break-after:auto;page-break-after:auto}.gridline{print-color-adjust:exact;-webkit-print-color-adjust:exact}}@media(max-width:900px){.page{transform-origin:top center;zoom:.82}}@media(max-width:700px){.page{zoom:.6}.controls{margin:12px}}@media(max-width:500px){.page{zoom:.42}.controls{align-items:stretch}.field{flex:1}.support-footer{padding:0 12px}.other-apps{padding:16px}}
+</style></head><body><header><h1>학년별 자동 문장쓰기 학습지 (세로형·다부수 생성)</h1><p>한 줄 15칸 이내의 다양한 문장이 부수별로 겹치지 않게 대량 생성됩니다.</p></header><section class="controls"><label class="field">학년<select id="grade"><option value="1">1학년</option><option value="2">2학년</option><option value="3">3학년</option><option value="4">4학년</option><option value="5">5학년</option><option value="6">6학년</option></select></label><label class="field">1부당 문장 수<select id="count"><option value="6">6문장 (1장)</option><option value="13" selected>13문장 (2장)</option><option value="20">20문장 (3장)</option><option value="27">27문장 (4장)</option><option value="34">34문장 (5장)</option></select></label><label class="field">생성 부수<select id="copies"><option value="1">1부</option><option value="2">2부</option><option value="3" selected>3부</option><option value="4">4부</option><option value="5">5부</option><option value="6">6부</option><option value="8">8부</option><option value="10">10부</option><option value="15">15부</option><option value="20">20부</option></select></label><label class="field">학습지 제목<input id="heading" value="바른글씨 문장 쓰기연습" style="min-width:210px"></label><button class="primary" onclick="generate()">새 문장 대량 생성</button><button onclick="document.getElementById('fileInput').click()">열기</button><button onclick="saveWorksheet()">저장</button><button onclick="printWorksheet()">인쇄 / PDF 저장</button><input type="file" id="fileInput" accept=".json,.txt" style="display:none" onchange="openWorksheet(event)"><a class="btn-support no-print" id="supportBtn" href="https://litt.ly/cho8232" target="_blank" rel="noopener noreferrer">🙌 응원하기</a></section><p class="help" id="statusHelp">A4 세로 폭(210mm) 한 줄 15칸, 페이지 번호 및 부수 표시 없음, 다부수 중복 방지 구성을 유지하고 저장 시 [학년]학년_[학습지제목]_[부수]부_[날짜].json 형식으로 저장됩니다.</p><div id="pages" class="pages"></div>
+<footer class="support-footer no-print" id="supportFooter">
+  <p class="support-footer-text">이 학습지가 도움이 되셨다면, 작은 응원으로 더 좋은 학습 자료를 만들어 갑니다.</p>
+  <a class="support-footer-link" id="footerSupportLink" href="https://litt.ly/cho8232" target="_blank" rel="noopener noreferrer">🙌 1,000원 응원하기</a>
+  <section class="other-apps" aria-labelledby="otherAppsTitle">
+    <h2 class="other-apps-title" id="otherAppsTitle">만든 다른 앱·학습지도 써 보세요</h2>
+    <ul class="other-apps-list">
+      <li>
+        <strong>초등학교 학년별 수학 연산 문제지 (반복 학습)</strong> —
+        <a href="https://class-kit-lab.github.io/math-worksheet/" target="_blank" rel="noopener noreferrer">문제지 바로 쓰기</a>
+      </li>
+      <li>
+        <strong>벨소리 제작기 (안드로이드 · 구글 플레이)</strong> —
+        <a href="https://play.google.com/store/apps/details?id=com.jangwoo.ringtonemaker" target="_blank" rel="noopener noreferrer">구글 플레이에서 보기</a>
+      </li>
+      <li class="other-apps-group">
+        <p class="other-apps-group-label"><strong>피클 미니앱 스토어 4종</strong> — 피클 앱 안 미니앱 스토어에서 검색 · <a href="https://pickle.com/ko" target="_blank" rel="noopener noreferrer">피클 앱 받기</a></p>
+        <ul class="other-apps-sublist">
+          <li><strong>도마뱀 케어</strong> — 급식·청소 기록 달력과 하루 상식</li>
+          <li><strong>피클 초대장 스레드 도우미</strong> — 초대 링크·스레드 댓글 초안 정리</li>
+          <li><strong>코스트코 장보기</strong> — 55종 목록·수량·예상 합계</li>
+          <li><strong>트레이더스 장보기</strong> — 64종 목록·수량·예상 합계</li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+</footer>
+
+<script>
+const TIMES=['오늘','아침에','점심에','오후에','수업 때','매일','학교에서','집에서','방학 때','주말에','교실에서','도서관에서','운동장에서','지금','방금','저녁에','쉬는 시간에','봄에','가을에','겨울에','여름에','어제','내일','공원에서','식당에서','복도에서','미술실에','음악실에','급식실에','과학실에'];
+const WAYS=['차근차근','열심히','스스로','꼼꼼히','바르게','즐겁게','조용히','신나게','정성껏','꾸준히','천천히','기쁘게','함께','서로','먼저','깨끗이','씩씩하게','다정하게','차분하게','끝까지','사이좋게','안전하게','친절하게','부지런히','명랑하게'];
+const SUBJECTS=['나는','우리는','친구가','동생이','언니가','오빠가','선생님이','모두가','우리 반이','짝꿍이','엄마가','아빠가','형아가','누나가','아이들이'];
+const OBJ_VERB_PAIRS=[
+  '사과를 먹어요','우유를 마셔요','책을 읽어요','공을 굴려요','그림을 그려요',
+  '연필을 깎아요','가방을 챙겨요','꽃을 살펴봐요','나무를 심어요','노래를 불러요',
+  '동화를 들어요','편지를 써요','종이를 접어요','물건을 정리해요','장난감을 나눠요',
+  '음식을 만들어요','빵을 구워요','과자를 먹어요','신발을 신어요','손을 씻어요',
+  '이를 닦아요','이불을 개어요','우산을 접어요','창문을 열어요','불을 꺼요',
+  '숙제를 해요','일기를 써요','받아쓰기해요','줄넘기를 해요','자전거를 타요',
+  '피아노를 쳐요','블록을 쌓아요','퍼즐을 맞춰요','색종이를 접어요','풀을 발라요',
+  '가위를 써요','지우개를 써요','공책을 펴요','필통을 챙겨요','물통을 채워요',
+  '화분에 물 줘요','책상을 닦아요','의자를 넣어요','신발을 정리해요','인사를 해요'
+];
+
+const ACTIONS={
+1:['글씨를 써요','책을 읽어요','그림을 그려요','노래를 불러요','수를 세어요','손을 씻어요','인사를 해요','가방을 챙겨요','연필을 잡아요','색칠을 해요','공을 굴려요','종이를 접어요','이름을 써요','꽃을 살펴봐요','나무를 그려요','친구를 도와요','책상을 닦아요','블록을 쌓아요','퍼즐을 맞춰요','동화를 들어요','글자를 읽어요','신발을 신어요','물건을 정리해요','약속을 지켜요','일기를 써요','우유를 마셔요','사과를 먹어요','줄을 잘 서요','웃으며 인사해요','바르게 앉아요','줄넘기를 해요','그림책 봐요','손을 들어요','자리에 앉아요','신발 정리해요'],
+2:['문장을 읽어요','받아쓰기해요','일기를 써요','책을 정리해요','동화를 읽어요','문제를 풀어요','그림을 그려요','친구를 도와요','교실을 닦아요','준비물 챙겨요','차례를 지켜요','생각을 말해요','낱말을 찾아요','편지를 써요','식물을 돌봐요','규칙을 지켜요','책을 골라요','발표를 해요','놀이를 해요','이야기 나눠요','글씨 고쳐 써요','관찰을 해요','동시를 읽어요','물건 정리해요','기록을 남겨요','책을 빌려요','손을 씻어요','바르게 걸어요','인사를 해요','약속을 지켜요','이불을 개어요','우산을 접어요','줄을 서요','복습을 해요','칭찬을 해요'],
+3:['관찰 글 적어요','자료를 찾아요','중심 생각 찾아요','문단을 읽어요','규칙을 말해요','친구 말 들어요','의견을 말해요','식물 관찰해요','내용을 줄여요','질문 만들어요','문제를 풀어요','생각 정리해요','도표를 살펴요','책을 소개해요','결과 비교해요','약속 실천해요','역할 나누어요','이유 설명해요','글을 고쳐 써요','자연 관찰해요','자료 분류해요','일기 기록해요','근거 찾아요','발표 준비해요','활동 돌아봐요','안전 지켜요','차례 지켜요','물 아껴 써요','힘 모아 해요','책 끝까지 읽어요','표로 정리해요','밑줄을 그어요','전등을 꺼요','지도를 봐요','예절을 지켜요'],
+4:['자료를 비교해요','주제를 정리해요','근거를 찾아요','의견을 나누어요','관찰 결과 적어요','문화유산 찾아요','지역 지도 봐요','중심 내용 찾아요','토론 준비해요','정보 확인해요','글 구조 살펴요','표를 해석해요','실험 계획해요','역할 분담해요','생각 발표해요','문제 분석해요','환경 관찰해요','문장 다듬어요','결과 기록해요','자료 조사해요','내용 설명해요','의견 조정해요','방법 찾아봐요','주장 정리해요','과정 돌아봐요','규칙 함께 정해요','친구 도와줘요','지도 살펴봐요','핵심 파악해요','차이 비교해요','지층을 살펴요','화석을 관찰해요','보고서 써요','안전모 써요','배려하며 말해요'],
+5:['정보를 분석해요','근거를 찾아요','자료를 검토해요','결과 비교해요','역사 자료 봐요','환경 문제 봐요','의견 조정해요','핵심 요약해요','발표 자료 짜요','원인을 찾아요','출처 확인해요','토론 정리해요','방법 검토해요','생각 비교해요','결과 기록해요','글 흐름 살펴요','근거로 말해요','탐구 계획해요','관찰 분석해요','문화 차이 봐요','문제 해결해요','주제 탐구해요','주장 뒷받침해요','실천 방법 찾아요','결론 정리해요','자세히 기록해요','원인 파악해요','배경 살펴봐요','목표 이뤄요','의미 배워요','인권을 존중해요','법을 지켜요','에너지 아껴요','조건을 정해요','예의를 갖춰요'],
+6:['신뢰도 살펴요','쟁점을 정리해요','관점을 비교해요','타당성 검토해요','사회 문제 봐요','역사 배경 봐요','환경 대책 짜요','탐구 결과 말해요','출처 확인해요','논리 근거 찾아요','원인 분석해요','방안 평가해요','실험 변인 봐요','토론 요약해요','문화 존중해요','공동체 규칙 봐요','비판적 읽기 해요','글 논지 파악해요','의미 해석해요','의사 결정 배워요','탐구 방법 봐요','사실 추측 나눠요','지속 방법 찾아요','의견 경청해요','핵심 설명해요','배경 살펴봐요','책임을 다해요','선택 중요해요','관점 넓혀요','근거 제시해요','선거에 참여해요','환경을 보전해요','변인을 통제해요','타당성 판단해요','사실을 검증해요']
+};
+
+const STANDALONE={
+1:[
+  '하늘에 하얀 구름이 떠요.','파란 하늘에 새가 날아요.','연못에 개구리가 뛰어요.','아침 햇살이 창에 비춰요.','노란 나비가 꽃에 앉아요.',
+  '시원한 바람이 살랑 불어요.','강아지가 꼬리를 흔들어요.','고양이가 햇볕에 잠자요.','비 온 뒤 무지개가 떴어요.','다람쥐가 도토리를 찾아요.',
+  '가족이 모여 저녁을 먹어요.','엄마와 시장에 다녀왔어요.','동생에게 책을 읽어 줘요.','아빠가 간식을 만들어 줘요.','마당에 예쁜 꽃이 피었어요.',
+  '고운 말을 쓰면 기분 좋아요.','친구와 장난감을 나눠요.','복도에서는 천천히 걸어요.','급식을 남기지 않고 먹어요.','종이 울리면 자리에 앉아요.',
+  '자기 전에 이를 깨끗이 닦아요.','일찍 자고 일찍 일어나요.','횡단보도에서 손을 들어요.','내 물건에 이름을 적어요.','칭찬을 들으니 뿌듯해요.',
+  '달콤한 딸기를 맛있게 먹어요.','운동장에서 신나게 달려요.','미술 시간에 그림을 그려요.','음악 시간에 노래를 불러요.','도서관에서 책을 읽어요.',
+  '비가 내려 우산을 썼어요.','눈사람을 멋지게 만들었어요.','화분에 물을 듬뿍 주었어요.','할머니께 반갑게 인사해요.','선생님 말씀을 잘 들어요.',
+  '연필을 바르게 잡고 써요.','줄을 서서 차례를 지켜요.','깨끗한 교실을 만들어요.','친구에게 먼저 인사해요.','오늘도 즐겁게 공부해요.'
+],
+2:[
+  '봄비가 내리자 새싹이 돋아요.','가을바람에 단풍잎이 날려요.','겨울 아침에 하얀 눈이 와요.','밤하늘에 별이 반짝여요.','화단 봉숭아에 물을 줬어요.',
+  '도서관에서 조용히 책 읽어요.','친구에게 고마움을 전했어요.','실수한 친구를 위로해 줘요.','우리 반이 함께 청소해요.','차례를 지키며 줄을 서요.',
+  '아침에 이불을 스스로 개어요.','편식하지 않고 골고루 먹어요.','어려운 문제도 끝까지 풀어요.','일기장에 오늘 일을 적어요.','공원에서 자전거를 탔어요.',
+  '할아버지께 안부 전화 드려요.','이웃 어른께 밝게 인사해요.','쓰레기를 분리해 버려요.','물건을 아껴 제자리에 둬요.','바른 자세로 글씨를 써요.',
+  '주인공의 마음을 생각해 봐요.','친구 말을 끝까지 들어요.','놀이터에서 안전하게 놀아요.','우산을 접어 꽂이에 넣어요.','오늘 배운 내용을 복습해요.',
+  '시계를 보고 시간을 읽어요.','받아쓰기 공부를 열심히 해요.','동시를 낭송하며 느낌 알아요.','우리 동네 모습을 그려 봐요.','가족의 소중함을 느껴요.',
+  '손을 씻어 감기를 예방해요.','차 조심하며 길을 건너요.','친구와 사이좋게 지내요.','준비물을 미리 챙겨 놓아요.','고운 말로 대화를 나눠요.',
+  '씨앗을 심고 정성껏 길러요.','맑은 날 소풍을 다녀왔어요.','재미있는 동화책을 빌렸어요.','서로 도우며 즐겁게 지내요.','스스로 할 일을 찾아 해요.'
+],
+3:[
+  '식물은 물과 햇빛이 필요해요.','계절에 따라 자연이 변해요.','우리 고장 문화유산을 지켜요.','지도로 동네 위치를 찾아요.','서로 다른 생각을 존중해요.',
+  '회의할 때는 규칙을 지켜요.','친구 장점을 찾아 칭찬해요.','독서록에 인상 깊은 글 적어요.','중심 문장에 밑줄을 그어요.','띄어쓰기에 주의해 글을 써요.',
+  '일회용품을 줄여 환경 지켜요.','빈 교실 전등은 끄고 나가요.','양치할 때 컵을 사용해요.','안전 수칙을 잘 지켜요.','위급할 때 침착히 행동해요.',
+  '자료를 나누어 표로 정리해요.','실험 전 안전 장비를 써요.','관찰 내용을 사실대로 적어요.','도서관에서 백과사전을 봐요.','역할을 나누어 활동했어요.',
+  '고마운 분께 감사 편지 써요.','바른 말 고운 말을 사용해요.','매일 조금씩 책을 읽어요.','실패해도 다시 도전해 봐요.','우리의 약속을 성실히 지켜요.',
+  '자석의 성질을 실험해 봐요.','동물의 한살이를 관찰해요.','바람과 공기의 힘을 느껴요.','우리 고장의 옛이야기 읽어요.','교통수단의 발달을 알아봐요.',
+  '알뜰하게 용돈을 사용해요.','이웃과 정을 나누며 살아요.','공공장소에서 예절을 지켜요.','글의 흐름을 파악하며 읽어요.','자신의 생각을 분명히 말해요.',
+  '건강을 위해 규칙적 운동해요.','스마트폰 사용 시간을 줄여요.','자연 보호 캠페인에 참여해요.','모둠 친구와 협력해 해결해요.','배운 내용을 생활에 적용해요.'
+],
+4:[
+  '물은 증발과 응결로 순환해요.','지층은 오랜 시간 쌓여 생겨요.','화석으로 옛 생물을 알아요.','우리 지역 자랑거리를 조사해요.','지도 기호로 시설을 찾아요.',
+  '공공기관은 주민을 도와요.','양보와 타협으로 갈등 풀어요.','토의로 좋은 해결책을 찾아요.','사실과 의견을 구분해 읽어요.','글쓴이의 생각을 파악해요.',
+  '알맞은 근거를 들어 말해요.','상대 입장을 배려해 대화해요.','규칙과 법을 지키면 안전해요.','경제 활동엔 선택이 중요해요.','자원을 아끼면 지구가 살아요.',
+  '자전거 탈 때 안전모를 써요.','인터넷 예절을 잘 지켜요.','저작권을 존중하며 활용해요.','체험 학습 후 보고서를 써요.','모둠원과 협력해 과제 풀어요.',
+  '계획을 세워 시간을 써요.','자신의 강점을 꾸준히 키워요.','어려운 이웃을 돕는 마음 가져요.','전통 문화를 소중히 여겨요.','호기심을 갖고 현상을 탐구해요.',
+  '식물의 잎과 줄기를 살펴봐요.','거울에 비친 빛을 관찰해요.','소리 전달 과정을 실험해요.','도시와 촌락의 교류 알아봐요.','민주주의의 기본 원리 배워요.',
+  '현명한 소비 생활을 실천해요.','지역 문제를 함께 해결해요.','문단의 짜임을 살펴 글을 써요.','다양한 관점으로 생각해요.','칭찬과 격려로 힘을 북돋아요.',
+  '봉사 활동으로 보람을 느껴요.','바른 자세로 독서하는 습관.','자연재해 대처 방법을 익혀요.','우리말의 아름다움을 느껴요.','책임감을 갖고 맡은 일 해요.'
+],
+5:[
+  '우리 역사 흐름을 바르게 알아요.','조상의 지혜가 담긴 유산 아껴요.','인권을 존중하는 태도가 중요해요.','법을 지키는 것이 기본이에요.','국회는 국민을 대표해 법 만들어요.',
+  '날씨와 기후는 생활에 영향 줘요.','생태계 균형을 지키려 노력해요.','온난화 막으려 에너지를 아껴요.','실험에서 다르게 할 조건 정해요.','관찰 결과를 객관적으로 적어요.',
+  '토론엔 타당한 근거를 대요.','반론도 예의를 갖추어 들어요.','글 구조를 알면 이해가 쉬워요.','매체 자료의 사실을 확인해요.','개인정보를 소중히 지켜요.',
+  '합리적 소비 습관을 길러요.','다른 의견을 조율해 결론 내요.','공동 목표를 위해 책임 다해요.','독서로 세상을 보는 눈 넓혀요.','자신의 진로와 적성을 찾아요.',
+  '실수로 배우며 한 걸음 커요.','감사를 표현하면 관계 깊어져요.','정직하고 성실히 생활해요.','작은 실천이 큰 변화를 만들어요.','건강을 위해 꾸준히 운동해요.',
+  '우리 국토의 위치와 영역 알아요.','조선 시대 문화 발전을 살펴봐요.','산과 염기의 성질을 실험해요.','물체의 운동 빠르기를 비교해요.','태양계 행성의 특징을 조사해요.',
+  '토의 절차를 지켜 의견을 모아요.','상대방을 설득하는 글을 써요.','환경 보전 실천 방안을 찾아요.','정보 윤리를 지키며 소통해요.','협동심으로 어려운 일 해내요.',
+  '자기 주도 학습 습관을 길러요.','비판적 사고로 문제를 바라봐요.','다양한 문화를 이해하고 포용해요.','약속과 신뢰를 소중히 여겨요.','미래를 준비하며 역량을 키워요.'
+],
+6:[
+  '민주주의는 대화로 발전해요.','선거는 국민의 소중한 권리예요.','법원은 공정한 재판을 해요.','세계 여러 나라 문화를 존중해요.','지구촌 문제 해결엔 협력이 필요.',
+  '지속 가능한 발전을 실천해요.','과학 탐구엔 변인 통제가 중요.', '계절 변화는 자전축 기울기 때문.','빛의 굴절과 반사를 실험해요.','정보 출처와 신뢰성을 살펴요.',
+  '논설문 주장의 타당성을 봐요.','근거 있는 글은 설득력 높아요.','토론으로 합리적 대안 찾아요.','다름을 인정하면 갈등 줄어요.','디지털 세상에서도 책임 다해요.',
+  '가짜 뉴스에 속지 않게 검증해요.','역사 사건의 원인과 영향 분석.','시대 배경을 고려해 평가해요.','경제 성장이 생활을 바꿨어요.','합리적 의사 결정을 적용해요.',
+  '자신의 선택에 책임을 져요.','미래 사회 역량을 꾸준히 키워요.','봉사 활동에 기쁘게 참여해요.','배려하는 말 한마디가 힘 돼요.','계획을 세워 성실히 실천해요.',
+  '국회와 정부의 역할을 배워요.','세계 여러 기후와 생활 알아봐요.','통일 한국의 미래를 그려 봐요.','전기의 이용과 안전을 익혀요.','연소와 소화 조건을 실험해요.',
+  '생물과 환경의 관계를 탐구해요.','글의 논지와 근거를 파악해요.','공감하며 듣는 태도를 길러요.','세계 시민 의식을 실천해요.','평화와 인권의 가치를 지켜요.',
+  '지구를 살리는 녹색 생활 실천.','과학적 태도로 사실을 탐구해요.','예술 작품을 감상하며 느껴요.','자신감을 갖고 도전을 이어가요.','성실한 노력으로 꿈을 이뤄요.'
+]
+};
+
+function makePool(g){
+  const set=new Set();
+  for(const s of STANDALONE[g]){
+    if(Array.from(s).length<=15)set.add(s);
+  }
+  for(const t of TIMES){
+    for(const w of WAYS){
+      for(const a of ACTIONS[g]){
+        const s=`${t} ${w} ${a}.`;
+        if(Array.from(s).length<=15)set.add(s);
+      }
+    }
+  }
+  for(const sub of SUBJECTS){
+    for(const w of WAYS){
+      for(const a of ACTIONS[g]){
+        const s=`${sub} ${w} ${a}.`;
+        if(Array.from(s).length<=15)set.add(s);
+      }
+    }
+  }
+  for(const sub of SUBJECTS){
+    for(const t of TIMES){
+      for(const a of ACTIONS[g]){
+        const s=`${sub} ${t} ${a}.`;
+        if(Array.from(s).length<=15)set.add(s);
+      }
+    }
+  }
+  for(const sub of SUBJECTS){
+    for(const ov of OBJ_VERB_PAIRS){
+      const s=`${sub} ${ov}.`;
+      if(Array.from(s).length<=15)set.add(s);
+    }
+  }
+  for(const t of TIMES){
+    for(const ov of OBJ_VERB_PAIRS){
+      const s=`${t} ${ov}.`;
+      if(Array.from(s).length<=15)set.add(s);
+    }
+  }
+  return Array.from(set);
+}
+
+let sets=[];let previousByGrade={};
+function shuffle(a){let b=[...a];for(let i=b.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
+function generate(){
+  let g=+document.getElementById('grade').value;
+  let perCopy=+document.getElementById('count').value;
+  let copies=+document.getElementById('copies').value;
+  let totalNeeded=perCopy*copies;
+  let pool=makePool(g);
+  let prev=new Set(previousByGrade[g]||[]);
+  let fresh=shuffle(pool.filter(s=>!prev.has(s)));
+  let usedBefore=shuffle(pool.filter(s=>prev.has(s)));
+  let ordered=[...fresh,...usedBefore];
+  while(ordered.length<totalNeeded){
+    ordered=[...ordered,...shuffle(pool)];
+  }
+  let picked=ordered.slice(0,totalNeeded);
+  previousByGrade[g]=[...picked];
+  sets=[];
+  for(let c=0;c<copies;c++){
+    sets.push(picked.slice(c*perCopy,(c+1)*perCopy));
+  }
+  document.getElementById('statusHelp').innerHTML=`현재 ${g}학년 후보 <strong>${pool.length.toLocaleString()}개</strong> 중 <strong>${copies}부 × ${perCopy}문장 = 총 ${totalNeeded}문장</strong>을 모두 다르게 생성했습니다. (총 ${copies*(perCopy<=6?1:1+Math.ceil((perCopy-6)/7))}장 인쇄)`;
+  render();
+}
+function grid(text,mode){
+  let line=document.createElement('div');line.className='gridline '+mode;
+  let chars=Array.from(text||'').slice(0,15);
+  for(let i=0;i<15;i++){
+    let cell=document.createElement('div');cell.className='cell';
+    if(mode!=='blank'&&chars[i]&&chars[i]!==' '){
+      let s=document.createElement('span');s.textContent=chars[i];cell.append(s);
+    }
+    line.append(cell);
+  }
+  return line;
+}
+function printWorksheet(){document.activeElement.blur();window.setTimeout(()=>window.print(),100)}
+function render(){
+  let pages=document.getElementById('pages');pages.replaceChildren();
+  let title=document.getElementById('heading').value||'바른글씨 문장 쓰기연습';
+  let totalCopies=sets.length;
+  sets.forEach((copySentences,copyIdx)=>{
+    let pageList=[];
+    if(copySentences.length>0){
+      pageList.push(copySentences.slice(0,6));
+      for(let i=6;i<copySentences.length;i+=7){
+        pageList.push(copySentences.slice(i,i+7));
+      }
+    }
+    let sentenceNum=0;
+    pageList.forEach((pageSentences,p)=>{
+      let page=document.createElement('article');page.className='page';
+      let head=document.createElement('div');head.className='pagehead';
+      let h=document.createElement('h2');h.textContent=title;head.append(h);
+      if(p===0)page.append(head);else page.classList.add("continuation");
+      pageSentences.forEach((sent)=>{
+        let idxInCopy=sentenceNum++;
+        let wrap=document.createElement('div');wrap.className='exercise';
+        let number=document.createElement('div');number.className='num';number.textContent=(idxInCopy+1)+'.';
+        let content=document.createElement('div');content.className='lines';
+        let edit=document.createElement('div');edit.className='screenonly';
+        let label=document.createElement('div');label.className='editlabel';
+        let input=document.createElement('input');input.className='editbox';input.value=sent;input.setAttribute('aria-label',`${copyIdx+1}부 ${idxInCopy+1}번 문장 수정`);
+        input.addEventListener('input',()=>{sets[copyIdx][idxInCopy]=input.value;draw()});
+        edit.append(label,input);content.append(edit);
+        let lines=document.createElement('div');lines.className='lines';
+        function draw(){
+          lines.replaceChildren();
+          let chars=Array.from(sets[copyIdx][idxInCopy]);
+          let part=chars.slice(0,15).join('');
+          lines.append(grid(part,'original'),grid('','blank'));
+          let tooLong=chars.length>15;
+          label.textContent=tooLong?'15칸 초과: 한 줄에 맞게 줄여 주세요. (15칸까지만 표시됨)':`${totalCopies>1?(copyIdx+1)+'부 ':''}${idxInCopy+1}번 문장 수정 (최대 15칸)`;
+          label.className='editlabel'+(tooLong?' warning':'');
+        }
+        draw();content.append(lines);wrap.append(number,content);page.append(wrap);
+      });
+      pages.append(page);
+    });
+  });
+}
+function saveWorksheet(){
+  const grade=document.getElementById('grade').value;
+  const count=document.getElementById('count').value;
+  const copies=document.getElementById('copies').value;
+  const heading=document.getElementById('heading').value;
+  const data={grade,count,copies,heading,sets};
+  const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json;charset=utf-8'});
+  const a=document.createElement('a');
+  const title=(heading||'문장쓰기_학습지').replace(/[\/:*?"<>|]/g,'_');
+  const d=new Date();
+  const stamp=`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;
+  const fileName=`${grade}학년_${title}_${copies}부_${stamp}.json`;
+  a.href=URL.createObjectURL(blob);
+  a.download=fileName;
+  a.click();
+  URL.revokeObjectURL(a.href);
+  document.getElementById('statusHelp').innerHTML=`<strong>${fileName}</strong> 파일로 저장했습니다.`;
+}
+function openWorksheet(e){
+  const file=e.target.files[0];
+  if(!file)return;
+  const reader=new FileReader();
+  reader.onload=function(ev){
+    try{
+      const text=ev.target.result;
+      if(file.name.endsWith('.txt')){
+        const lines=text.split(/\r?\n/).map(s=>s.trim()).filter(Boolean);
+        if(lines.length===0){
+          document.getElementById('statusHelp').innerHTML='<span class="warning">불러올 문장이 없습니다.</span>';
+          return;
+        }
+        sets=[lines];
+        document.getElementById('copies').value='1';
+        document.getElementById('statusHelp').innerHTML=`텍스트 파일에서 <strong>${lines.length}문장</strong>을 불러왔습니다.`;
+        render();
+        return;
+      }
+      const data=JSON.parse(text);
+      if(data.grade)document.getElementById('grade').value=data.grade;
+      if(data.count)document.getElementById('count').value=data.count;
+      if(data.copies)document.getElementById('copies').value=data.copies;
+      if(data.heading)document.getElementById('heading').value=data.heading;
+      if(Array.isArray(data.sets)){
+        sets=data.sets;
+        const total=sets.reduce((acc,cur)=>acc+cur.length,0);
+        document.getElementById('statusHelp').innerHTML=`저장된 파일에서 <strong>${sets.length}부 (총 ${total}문장)</strong>를 불러왔습니다.`;
+        render();
+      }
+    }catch(err){
+      document.getElementById('statusHelp').innerHTML='<span class="warning">파일을 읽는 중 오류가 발생했습니다. 올바른 저장 파일(.json)인지 확인해 주세요.</span>';
+    }finally{
+      e.target.value='';
+    }
+  };
+  reader.readAsText(file,'utf-8');
+}
+document.getElementById('heading').addEventListener('input',render);
+generate();
+</script></body></html>
